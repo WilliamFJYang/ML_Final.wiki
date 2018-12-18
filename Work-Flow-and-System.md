@@ -6,4 +6,4 @@ This PPT will present the work flow of machine vision system and show Cooperativ
 
 ![Annotation and Training ](https://github.com/WilliamFJYang/ML_Final/blob/master/AaT.gif)
 
-
+![Predict](https://github.com/WilliamFJYang/ML_Final/blob/master/PaS.gif)
